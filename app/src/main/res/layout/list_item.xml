@@ -1,0 +1,5 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@drawable/card" android:foreground="?attr/selectableItemBackground"
+    android:focusable="true" android:clickable="true" android:minHeight="56dp" android:padding="14dp" android:layout_marginTop="8dp">
+    <TextView android:id="@+id/row_title" style="@style/SafarSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="17sp" />
+    <TextView android:id="@+id/row_subtitle" style="@style/SafarBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="14sp" />
+</LinearLayout>

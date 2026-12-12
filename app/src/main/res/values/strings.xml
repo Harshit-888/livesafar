@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Live Safar</string>
+    <string name="map_find_route">Find a route</string>
+    <string name="map_live_transit">Live transit</string>
+    <string name="map_browse">Browse</string>
+    <string name="map_bus_stop_list">Browse buses and stops</string>
+    <string name="map_my_location">My location</string>
+    <string name="map_recenter">Recenter map</string>
+    <string name="map_zoom_in">Zoom in</string>
+    <string name="map_zoom_out">Zoom out</string>
+</resources>

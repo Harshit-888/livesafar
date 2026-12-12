@@ -1,0 +1,48 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/map_background">
+    <com.livesafar.passenger.TransitMap android:id="@+id/map" android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout android:id="@+id/map_top" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="top" android:layout_marginHorizontal="16dp" android:background="@drawable/map_panel"
+        android:elevation="6dp" android:orientation="horizontal" android:gravity="center_vertical"
+        android:paddingStart="10dp" android:paddingEnd="8dp">
+        <ImageView android:layout_width="40dp" android:layout_height="40dp" android:background="@drawable/hero"
+            android:importantForAccessibility="no" android:padding="8dp" android:src="@drawable/ic_brand" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/map_search" style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:minHeight="56dp"
+            android:gravity="start|center_vertical" android:text="@string/map_find_route" android:textColor="?attr/colorOnSurface"
+            app:icon="@drawable/ic_map_search" app:iconGravity="end" app:iconTint="?attr/colorPrimary" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/map_tools" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end" android:layout_marginEnd="16dp" android:orientation="vertical"
+        android:elevation="4dp" android:background="@drawable/map_panel">
+        <ImageButton android:id="@+id/map_location" style="@style/SafarMapTool"
+            android:contentDescription="@string/map_my_location" android:src="@drawable/ic_map_locate" />
+        <ImageButton android:id="@+id/map_center" style="@style/SafarMapTool"
+            android:contentDescription="@string/map_recenter" android:src="@drawable/ic_map_center" />
+        <ImageButton android:id="@+id/zoom_in" style="@style/SafarMapTool"
+            android:contentDescription="@string/map_zoom_in" android:src="@drawable/ic_map_zoom_in" />
+        <ImageButton android:id="@+id/zoom_out" style="@style/SafarMapTool"
+            android:contentDescription="@string/map_zoom_out" android:src="@drawable/ic_map_zoom_out" />
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/map_bottom" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_gravity="bottom" android:layout_marginHorizontal="16dp"
+        android:background="@drawable/map_panel" android:elevation="6dp"
+        android:paddingStart="16dp" android:paddingEnd="8dp" android:paddingVertical="4dp"
+        android:gravity="center_vertical" android:orientation="horizontal">
+        <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+            android:orientation="vertical" android:paddingVertical="8dp" android:paddingEnd="4dp">
+            <TextView android:id="@+id/map_title" style="@style/SafarSection" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="@string/map_live_transit" android:textSize="17sp"
+                android:accessibilityHeading="true" />
+            <TextView android:id="@+id/map_status" style="@style/SafarBody" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:textSize="13sp" android:accessibilityLiveRegion="polite" />
+        </LinearLayout>
+        <com.google.android.material.button.MaterialButton android:id="@+id/map_buses" style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="48dp"
+            android:text="@string/map_browse" android:contentDescription="@string/map_bus_stop_list" />
+    </LinearLayout>
+</FrameLayout>

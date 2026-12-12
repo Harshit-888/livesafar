@@ -1,0 +1,36 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "catalog": {
+      ".read": true
+    },
+    "drivers": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid"
+      }
+    },
+    "locations": {
+      ".read": true,
+      "$bus": {
+        ".write": "auth != null && newData.exists() && root.child('drivers').child(auth.uid).child('busId').val() === $bus && root.child('catalog').child('buses').child($bus).exists()",
+        ".validate": "newData.hasChildren(['latitude', 'longitude', 'capturedAt']) && (!data.exists() || newData.child('capturedAt').val() > data.child('capturedAt').val())",
+        "latitude": {
+          ".validate": "newData.isNumber() && newData.val() >= -90 && newData.val() <= 90"
+        },
+        "longitude": {
+          ".validate": "newData.isNumber() && newData.val() >= -180 && newData.val() <= 180"
+        },
+        "capturedAt": {
+          ".validate": "newData.isNumber() && newData.val() >= now - 30000 && newData.val() <= now + 10000"
+        },
+        "heading": {
+          ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() < 360"
+        },
+        "$other": {
+          ".validate": false
+        }
+      }
+    }
+  }
+}

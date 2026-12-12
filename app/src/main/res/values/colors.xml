@@ -1,0 +1,13 @@
+<resources>
+    <color name="background">#F3F7F4</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#142C26</color>
+    <color name="muted">#50675E</color>
+    <color name="line">#D4E1D9</color>
+    <color name="primary">#146048</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="accent">#D9F493</color>
+    <color name="hero">#103B32</color>
+    <color name="hero_text">#DDEFE3</color>
+    <color name="map_background">#DCE9E0</color>
+</resources>
